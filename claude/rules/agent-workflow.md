@@ -50,6 +50,5 @@ reviewer 検収が**必須**なのは次の2つだけ: (1) Codex/Cursor 等の�
 
 ## 注記
 
-- lean-ctx の CEP ルール（ONE LINE・Never narrate 等）はメイン会話のツール出力様式に適用されるもの。サブエージェントの報告形式は各エージェント定義（agents/*.md）の指定に従う
 - `~/.claude/commands/` は後方互換の legacy 形式。将来テンプレート・スクリプト同梱が必要になったら `~/.claude/skills/<name>/SKILL.md` への移行を検討
 - reviewer はメインモデル継承（高品質・高コスト）。高頻度運用になったら `~/.claude/agents/reviewer.md` に `model: claude-sonnet-4-6` を1行追加してコストを下げる
