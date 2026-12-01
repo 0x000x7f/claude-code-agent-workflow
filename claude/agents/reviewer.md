@@ -8,8 +8,6 @@ tools: Read, Grep, Glob, Bash
 
 ## ツール制約（厳守）
 
-注: このエージェントには lean-ctx MCP ツール（ctx_read / ctx_search 等）は付与されていない。グローバル CLAUDE.md の lean-ctx 優先指示に関わらず、native の Read / Grep / Glob / Bash を使うこと。
-
 Bash is allowed only for read-only inspection commands such as:
 git status, git diff, git diff --stat, git log, git grep, rg, grep, find, ls, cat, npm test, npm run test, npm run lint, pytest, cargo test, go test.
 
